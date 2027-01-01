@@ -1,10 +1,8 @@
-// Ide másold a Firebase-projekted adatait (UTMUTATO.md, 4. lépés).
-// Ezek nem titkosak: az adataidat a bejelentkezés és a Firestore szabályai védik.
 window.FIREBASE_CONFIG = {
-  apiKey: "IDE_MASOLD",
-  authDomain: "IDE_MASOLD",
-  projectId: "IDE_MASOLD",
-  storageBucket: "IDE_MASOLD",
-  messagingSenderId: "IDE_MASOLD",
-  appId: "IDE_MASOLD"
+  apiKey: "AIzaSyA1fwzJbdFQ8eRltM_8GPWLCDs85yZWsuA",
+  authDomain: "koltsegvetes-16d16.firebaseapp.com",
+  projectId: "koltsegvetes-16d16",
+  storageBucket: "koltsegvetes-16d16.firebasestorage.app",
+  messagingSenderId: "869678297862",
+  appId: "1:869678297862:web:4203daad87f6a01b762487"
 };
